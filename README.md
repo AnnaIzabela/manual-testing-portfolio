@@ -25,6 +25,5 @@ Two projects are included:
 - Bug reporting (for educational purposes)
 
 ## Repository Structure
-- `Test_Scenarios.docx` – test scenarios for PHPTRAVELS demo
-- `Test_Cases.docx` – detailed test cases for PHPTRAVELS demo
-- `Test_Cases_Bug_Report.docx` – detailed test cases for static QA site
+- `PHPTRAVELS/` – test cases and scenarios for PHPTRAVELS demo
+- `Static-QA-Website/` – test cases and bugs report for static QA website
